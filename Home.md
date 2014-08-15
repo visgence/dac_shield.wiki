@@ -19,8 +19,12 @@ Equipment Needed:
 * Oscilloscope
 
 ## Battery Wiring
-The easiest way to get a dual output power supply is to connect two 9 or 12v batteries in series
-_
+The easiest way to get a dual output power supply is to connect two 9 or 12v batteries in series where the middle junction is ground. 
+
+## Basic Split Rail/Voltage Power Supply
+The most common split rail power supply involved a 12V center tapped transformer, bridge rectifier and large filtering capacitors
+   
+
 ## Connection to dual-output power supply
 _If you don't have a dual-output power supply, two single-output, isolated power supplies can be used_
 __TODO: Add notes about connecting the shield to two bench supplies__
