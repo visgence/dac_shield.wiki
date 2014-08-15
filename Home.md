@@ -21,9 +21,10 @@ Equipment Needed:
 ## Battery Wiring
 The easiest way to get a dual output power supply is to connect two 9 or 12v batteries in series where the middle junction is ground. 
 
+
 ## Basic Split Rail/Voltage Power Supply
-The most common split rail power supply involved a 12V center tapped transformer, bridge rectifier and large filtering capacitors
-   
+The most common split rail power supply involved a 12V center tapped transformer, bridge rectifier and large filtering capacitors.
+![](http://static.visgence.com/images/dac_shield/psu.png)   
 
 ## Connection to dual-output power supply
 _If you don't have a dual-output power supply, two single-output, isolated power supplies can be used_
