@@ -17,13 +17,13 @@ Equipment Needed:
 * Dual-output power supply or two batteries
 * Arduino Uno, Duemilanove, Mega, or compatible board
 * Oscilloscope
-
+## Battery Wiring
+The easiest way to get a dual output power supply is to connect two 9 or 12v batteries in series
+_
 ## Connection to dual-output power supply
 _If you don't have a dual-output power supply, two single-output, isolated power supplies can be used_
 __TODO: Add notes about connecting the shield to two bench supplies__
 
-## Battery Wiring
-__TODO: Add battery wiring__
 
 ## Connection Diagram
 __TODO: Add schematic and connection instructions___
