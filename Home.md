@@ -17,6 +17,7 @@ Equipment Needed:
 * Dual-output power supply or two batteries
 * Arduino Uno, Duemilanove, Mega, or compatible board
 * Oscilloscope
+
 ## Battery Wiring
 The easiest way to get a dual output power supply is to connect two 9 or 12v batteries in series
 _
