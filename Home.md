@@ -4,10 +4,7 @@ _This is a work in progress. If you have a specific question which isn't answere
 
 Hardware Overview
 =================
-**Rev 3**
 ![Rev3](http://static.visgence.com/images/dac_shield/dac_shield_rev3.jpg)
-
-**Rev 4**
 ![Rev3](http://static.visgence.com/images/dac_shield/dac_shield_rev4.jpg)
 
 ## Differences Between Rev3 and Rev4
