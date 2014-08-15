@@ -23,7 +23,7 @@ The easiest way to get a dual output power supply is to connect two 9 or 12v bat
 
 
 ## Basic Split Rail/Voltage Power Supply
-The most common split rail power supply involved a 12V center tapped transformer, bridge rectifier and large filtering capacitors.
+The most common split rail power supply uses a 12V center tapped transformer, bridge rectifier and large filtering capacitors.
 ![](http://static.visgence.com/images/dac_shield/psu.png)   
 
 ## Connection to dual-output power supply
@@ -32,7 +32,7 @@ __TODO: Add notes about connecting the shield to two bench supplies__
 
 
 ## Connection Diagram
-__TODO: Add schematic and connection instructions___
+![](http://static.visgence.com/images/dac_shield/connection_diagram.png)
 
 ## Load Test Sketch
 __TODO: Add instructions and notes about loading the test sketches__
