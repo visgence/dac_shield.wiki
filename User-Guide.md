@@ -4,4 +4,30 @@ _This is a work in progress. If you have a specific question which isn't answere
 
 Hardware Overview
 =================
-![Power DAC Shield Hardware Overview](http://visgence.com/static/images/dac_shield.JPG)
+![Power DAC Shield Rev 3](https://www.dropbox.com/s/y7fc42rrkltv59g/dac_shield_rev3.png)
+![Power DAC Shield Rev4](https://www.dropbox.com/s/4u189s9hn1ft0ns/dac_shield_rev4.png)
+
+## Differences Between Rev3 and Rev4
+* Adjustment potentiometer - The direction of the adjustment pot has changed. In Rev 4, turning the pot clockwise increases gain and turning counter-clockwise decreases gain. The pot has also been labeled with a "+" and "-" in Rev 4
+* Minor routing changes, improved silkscreen size and clarity
+
+Connecting and Testing the Power DAC Shield
+===========================================
+Equipment Needed:
+* Power DAC Shield
+* Dual-output power supply or two batteries
+* Arduino Uno, Duemilanove, Mega, or compatible board
+* Oscilloscope
+
+## Connection to dual-output power supply
+_If you don't have a dual-output power supply, two single-output, isolated power supplies can be used_
+__TODO: Add notes about connecting the shield to two bench supplies__
+
+## Battery Wiring
+__TODO: Add battery wiring__
+
+## Connection Diagram
+__TODO: Add schematic and connection instructions___
+
+## Load Test Sketch
+__TODO: Add instructions and notes about loading the test sketches__
