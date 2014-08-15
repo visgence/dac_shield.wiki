@@ -5,10 +5,10 @@ _This is a work in progress. If you have a specific question which isn't answere
 Hardware Overview
 =================
 **Rev 3**
-![Rev3](http://static.visgence.com/images/dac_shield/dac_shield_rev3.png)
+![Rev3](http://static.visgence.com/images/dac_shield/dac_shield_rev3.jpg)
 
 **Rev 4**
-![Rev3](http://static.visgence.com/images/dac_shield/dac_shield_rev4.png)
+![Rev3](http://static.visgence.com/images/dac_shield/dac_shield_rev4.jpg)
 
 ## Differences Between Rev3 and Rev4
 * Adjustment potentiometer - The direction of the adjustment pot has changed. In Rev 4, turning the pot clockwise increases gain and turning counter-clockwise decreases gain. The pot has also been labeled with a "+" and "-" in Rev 4
