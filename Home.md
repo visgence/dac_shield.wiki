@@ -39,7 +39,7 @@ The heart of this shield is the MCP4921 ([Datasheet](http://ww1.microchip.com/do
 
 ```c
 //Method to write to the DAC
-void writeMCP492x(uint16_t data,uint8_t slave_select,) {
+void writeMCP492x(uint16_t data,uint8_t slave_select) {
   // Take the top 4 bits of config and the top 4 valid bits (data is actually a 12 bit number) 
   //and OR them together
   uint8_t config = 0x30; 
@@ -60,3 +60,84 @@ void writeMCP492x(uint16_t data,uint8_t slave_select,) {
   digitalWrite(slave_select, HIGH);
 }
 ```
+
+While this is very straight forward, the digitalWrite method is fairly slow and can impact the ability to produce high frequency waves. An alternative is to write directly using the PORT. A good article explaining this can be found [here](http://www.instructables.com/id/Arduino-is-Slow-and-how-to-fix-it/).  
+For the Uno we can define Slave Select pins the following way:
+```c
+#define SS0 (1 << 2) //Slave Select 0 PORTB
+#define SS0PORT PORTB   
+
+#define SS1 (1 << 1) //Slave Select 1 PORTB
+#define SS1PORT PORTB
+
+#define SS2 (1 << 0) //Slave Select 2 PORTB
+#define SS2PORT PORTB
+
+#define SS3 (1 << 7) //Slave Select 2 PORTD
+#define SS3PORT PORTD
+```
+
+For the Mega the Slave Selects are defined the as the following. 
+```c
+#define SS0 (1 << 4) //Slave Select 0 PORTB
+#define SS0PORT PORTB   
+
+#define SS1 (1 << 6) //Slave Select 1 PORTH
+#define SS1PORT PORTH
+
+#define SS2 (1 << 5) //Slave Select 2 PORTH
+#define SS2PORT PORTH
+
+#define SS3 (1 << 4) //Slave Select 2 PORTH
+#define SS3PORT PORTH
+```
+
+The WriteMCP Method will now be modified:
+```c
+//Method to write to the DAC
+void writeMCP492x(uint16_t data,uint8_t ss,volatile uint8_t* slave_port) {
+  // Take the top 4 bits of config and the top 4 valid bits (data is actually a 12 bit number) 
+  //and OR them together
+  uint8_t config = 0x30; 
+  uint8_t top_msg = (config & 0xF0) | (0x0F & (data >> 8));
+  
+  // Take the bottom octet of data
+  uint8_t lower_msg = (data & 0x00FF);
+   
+  // Select our DAC, Active LOW
+  *slave_port &= ~ss;
+ 
+  // Send first 8 bits
+  SPI.transfer(top_msg);
+  // Send second 8 bits
+  SPI.transfer(lower_msg);
+  
+  //Deselect DAC
+  *slave_port |= ss;
+}
+```
+
+Here are is of is an example of generating a square wave using the digital Digitalwrite version
+```c
+while(1) {
+  writeMCP492x(4097,10); //Write max voltage to shield 0 (SS pin 10)
+  writeMCP492x(0,10); //Write min voltage to shield 0 (SS pin 10)
+}
+```
+
+The same example using the direct port 
+```c
+while(1) {
+  writeMCP492x(4097,10,SS0,SS0PORT); //Write max voltage to shield 0
+  writeMCP492x(0,10,SS0,SS0PORT); //Write min voltage to shield 0
+}
+```
+_SAY what the frequency difference is_
+
+
+
+
+
+
+
+
