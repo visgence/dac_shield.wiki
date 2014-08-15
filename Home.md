@@ -34,5 +34,23 @@ __TODO: Add notes about connecting the shield to two bench supplies__
 ## Connection Diagram
 ![](http://static.visgence.com/images/dac_shield/connection_diagram.png)
 
-## Load Test Sketch
-__TODO: Add instructions and notes about loading the test sketches__
+## Programming
+The heart of this shield is the MCP4921 ([(Datasheet)](). This DAC uses the SPI protocol and can be written to either using the hard SPI on the Uno or bit-banged on Mega. The first step is to write a method that can send a unsigned 16 integer to the DAC. Since this is a 12bit The max voltage will be 4098, zero volts is 2048 and the negative max voltage is 0. The DAC is triggered one one of the 4 slave select pins (10,9,8,7) depending on the jumper. There are two ways these ping can be written, the first is to use the Arduino Digital Write.
+`//Method to write to the DAC
+void writeMCP492x(uint16_t data, uint8_t config,uint8_t ss,volatile uint8_t* slave_port) {
+  // Take the top 4 bits of config and the top 4 valid bits (data is actually a 12 bit number) and or them together
+  uint8_t top_msg = (config & 0xF0) | (0x0F & (data >> 8));
+  
+  // Take the bottom octet of data
+  uint8_t lower_msg = (data & 0x00FF);
+   
+  // Select our DAC
+  *slave_port &= ~ss;
+  // Send first 8 bits
+  shiftOut(MOSI,CLK,MSBFIRST,top_msg);
+  // Send second 8 bits
+  shiftOut(MOSI,CLK,MSBFIRST,lower_msg);
+  *slave_port |= `
+
+
+
