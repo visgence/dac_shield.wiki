@@ -4,7 +4,7 @@ _This is a work in progress. If you have a specific question which isn't answere
 
 Hardware Overview
 =================
-![Power DAC Shield Rev 3](https://www.dropbox.com/s/y7fc42rrkltv59g/dac_shield_rev3.png)
+![Power DAC Shield Rev 3](https://dl.dropboxusercontent.com/content_link/Q3ZjBmRM9jpzuRX6KgSPn0KYSCidZLUOAK4ZIwWTeg4bvcQab7uCWlkSEk7bqIKE?dl=1)
 ![Power DAC Shield Rev4](https://www.dropbox.com/s/4u189s9hn1ft0ns/dac_shield_rev4.png)
 
 ## Differences Between Rev3 and Rev4
