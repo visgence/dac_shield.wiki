@@ -4,8 +4,7 @@ _This is a work in progress. If you have a specific question which isn't answere
 
 Hardware Overview
 =================
-![Power DAC Shield Rev 3](https://dl.dropboxusercontent.com/content_link/Q3ZjBmRM9jpzuRX6KgSPn0KYSCidZLUOAK4ZIwWTeg4bvcQab7uCWlkSEk7bqIKE?dl=1)
-![Power DAC Shield Rev4](https://www.dropbox.com/s/4u189s9hn1ft0ns/dac_shield_rev4.png)
+__TODO: link to rev 3 and rev 4 photos__
 
 ## Differences Between Rev3 and Rev4
 * Adjustment potentiometer - The direction of the adjustment pot has changed. In Rev 4, turning the pot clockwise increases gain and turning counter-clockwise decreases gain. The pot has also been labeled with a "+" and "-" in Rev 4
