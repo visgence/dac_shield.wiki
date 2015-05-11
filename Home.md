@@ -4,7 +4,7 @@ _This is a work in progress. If you have a specific question which isn't answere
 
 Hardware Overview
 =================
-![Rev4.5](http://visgence.com/static/images/hardware_images/power_dac_shield_rev_4.5.jpg)
+![Rev4_._5](http://visgence.com/static/images/hardware_images/power_dac_shield_rev_4.5.jpg)
 ![Rev4](http://static.visgence.com/images/dac_shield/dac_shield_rev4.jpg)
 ![Rev3](http://static.visgence.com/images/dac_shield/dac_shield_rev3.jpg)
 
