@@ -10,12 +10,16 @@ Hardware Overview
 
 ##Changelog
 Rev 4.5
-* Ceramic C2
+* C2 - 47u, ceramic
 * Pluggable headers for power input and output connections
 
 Rev4 
 * Adjustment potentiometer - The direction of the adjustment pot has changed. In Rev 4, turning the pot clockwise increases gain and turning counter-clockwise decreases gain. The pot has also been labeled with a "+" and "-" in Rev 4
 * Minor routing changes, improved silkscreen size and clarity
+
+Rev3
+* C2 - 22u, Tantalum
+* R7, R8, R9 - 2.2k
 
 ## Differences Between Rev3 and Rev4
 
