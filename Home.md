@@ -21,7 +21,6 @@ Rev3
 * C2 - 22u, Tantalum
 * R7, R8, R9 - 2.2k
 
-## Differences Between Rev3 and Rev4
 
 Connecting and Testing the Power DAC Shield
 ===========================================
