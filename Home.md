@@ -4,13 +4,20 @@ _This is a work in progress. If you have a specific question which isn't answere
 
 Hardware Overview
 =================
-![Rev4_._5](http://visgence.com/static/images/hardware_images/power_dac_shield_rev_4.5.jpg)
+![Rev4](http://visgence.com/static/images/hardware_images/power_dac_shield_rev_4.5.jpg)
 ![Rev4](http://static.visgence.com/images/dac_shield/dac_shield_rev4.jpg)
 ![Rev3](http://static.visgence.com/images/dac_shield/dac_shield_rev3.jpg)
 
-## Differences Between Rev3 and Rev4
+##Changelog
+Rev 4.5
+* Ceramic C2
+* Pluggable headers for power input and output connections
+
+Rev4 
 * Adjustment potentiometer - The direction of the adjustment pot has changed. In Rev 4, turning the pot clockwise increases gain and turning counter-clockwise decreases gain. The pot has also been labeled with a "+" and "-" in Rev 4
 * Minor routing changes, improved silkscreen size and clarity
+
+## Differences Between Rev3 and Rev4
 
 Connecting and Testing the Power DAC Shield
 ===========================================
