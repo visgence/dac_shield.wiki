@@ -8,7 +8,7 @@ Hardware Overview
 ![Rev4](http://static.visgence.com/images/dac_shield/dac_shield_rev4.jpg)
 ![Rev3](http://static.visgence.com/images/dac_shield/dac_shield_rev3.jpg)
 
-##Changelog
+## Changelog
 Rev 4.5
 * C2 - 47u, ceramic
 * Pluggable headers for power input and output connections
@@ -33,6 +33,15 @@ Equipment Needed:
 ## Battery Wiring
 The easiest way to get a dual output power supply is to connect two 9 or 12v batteries in series where the middle junction is ground. 
 
+## Voltage drop across PTC fuse
+
+The PTC fuse adds a non-trivial resistance in the output signal path. This causes voltage drop at the output that is equal to (the current being delivered) * (the resistance of the fuse). The typical resistance of the PTC seems to be about 8ohms, meaning that the voltage at the output will be about 0.8 volts lower than expected when the output is sourcing 100mA.
+
+To fix this...
+
+1. If you have a purely resistive load, it it possible to compensate for this extra drop by increasing the value sent to the DAC.
+2. You can connect the feedback trace to the output side of the fuse rather than the opamp side.
+3. You can short out the fuse. 
 
 ## Basic Split Rail/Voltage Power Supply
 The most common split rail power supply uses a 12V center tapped transformer, bridge rectifier and large filtering capacitors.
